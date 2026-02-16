@@ -1,0 +1,43 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    width: 100%;
+    font-family: Arial, Helvetica, sans-serif
+}
+
+header{
+    display: flex;
+    background-color: #8E51FF;
+    color: #FFFFFF;
+    height: 60px;
+}
+header h1{
+    margin: 0px auto;
+    padding-top: 5px;
+}
+
+
+#content{
+    display: grid;
+    grid-template-columns: .5fr, .5fr;
+}
+aside{
+    height: 1000px;
+    width: 20%;
+    background-color: #C4B4FF;
+}
+.boton{
+    width: 90%;
+    display: block;
+    height: 80px;
+    margin: 10px;
+    border: none;
+    border-radius: 10px;
+    background-color: #FF8904;
+    font-size: 28px;
+    font-weight: bold;
+    color: #ffffff;
+}
