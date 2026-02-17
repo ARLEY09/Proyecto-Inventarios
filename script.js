@@ -1,3 +1,14 @@
+/*
+1. Crear un Inventario  
+Crea un arreglo llamado inventario que contenga los siguientes productos (usa objetos 
+con las propiedades: nombre, codigo, cantidad, precio):  
+• Producto 1: Televisor 4K, código: TV001, cantidad: 10, precio: 300  
+• Producto 2: Auriculares Bluetooth, código: AU002, cantidad: 2, precio: 50  
+• Producto 3: Smartphone, código: SP003, cantidad: 0, precio: 500  
+• Producto 4: Laptop, código: LP004, cantidad: 15, precio: 800
+*/
+
+
 //Declarando Arreglo
 
 let inventario=[
@@ -18,8 +29,10 @@ function MostrarProductos(){
 }
 
 
+////////////////////////////////////////////////////////////////////////////////
+/////////////////////////////  FUNCIONES PRINCIPALES  //////////////////////////
+////////////////////////////////////////////////////////////////////////////////
 
-//FUNCIONES PRINCIPALES
 
 function Stock(){
     let stock=""
